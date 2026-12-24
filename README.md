@@ -1,17 +1,21 @@
-# Text to speech with the Leap API
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/leap-voice-over/main/artwork/mobile-dark.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/leap-ai/leap-voice-over/main/artwork/mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/leap-voice-over/main/artwork/desktop-dark.webp">
+  <img src="https://raw.githubusercontent.com/leap-ai/leap-voice-over/main/artwork/desktop.webp" width="100%" alt="Text to speech. Estimate the cost of your script before making a recording.">
+</picture>
 
-Estimate the cost of a voice-over from a text file. Pick a voice, review a quote and save the recording as an MP3. Python handles the full workflow. TypeScript and curl show how to check prices without a key.
+# Text to speech with Python and the Leap API
+
+[Listen to the voices on Leap](https://www.tryleap.ai/recipes/voice-over?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_gallery) or estimate a script locally. Pick a voice, confirm a quote and save the MP3. [TypeScript](#typescript) and [curl](#curl) also show how to check prices without a key.
 
 [Use this template](https://github.com/leap-ai/leap-voice-over/generate) · [Speech guide](https://www.tryleap.ai/docs/examples/speech-and-music?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_docs) · [Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_readme)
 
-## Price a script without uploading it
-
-Use Python 3.11 or newer. No dependencies, account or API key needed.
+**Try Python 3.11 or newer.** No dependencies, account or API key needed.
 
 ```sh
 git clone https://github.com/leap-ai/leap-voice-over.git
-cd leap-voice-over
-python3 voice.py example.txt
+cd leap-voice-over && python3 voice.py example.txt
 ```
 
 The CLI reads the [public voice-over catalog entry](https://api.tryleap.ai/v1/public/models/leap/voice-over@1). It counts characters locally after trimming whitespace at both ends. Only the model lookup goes over the network.
@@ -81,5 +85,7 @@ node --test estimate.test.mts
 ```
 
 The tests simulate quotes, a price change, a lost response, polling, saving and recovery. They make no requests and create no actual speech. The live generation path requires a funded workspace.
+
+The header is a Leap brand illustration. The MIT license applies to the code.
 
 [More Leap examples](https://github.com/leap-ai) · [MIT license](LICENSE)
