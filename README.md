@@ -48,7 +48,7 @@ curl -fsS https://api.tryleap.ai/v1/public/models/leap/voice-over@1 \
 ## Make a recording in Python
 
 1. Put a UTF-8 script in the ignored `scripts/` directory. Use text you have permission to share. The current preset accepts up to 4,000 characters.
-2. [Create a workspace key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_setup). Use `generations:read` for quotes and run status. Add `generations:write` to create a recording. Keep the key out of source files, logs and command history.
+2. [Create a workspace key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_setup). New keys include both `generations:read` and `generations:write`. The same key can check a quote and start a paid recording. Keep the key out of source files, logs and command history.
 3. Set `LEAP_API_KEY` in the environment through your secret manager or a hidden prompt. In Bash, use `read -rs -p "Leap API key: " LEAP_API_KEY` followed by `export LEAP_API_KEY`. The CLI does not read a dotenv file.
 
 **Free quote.** This sends your text and voice choice to Leap. It does not create a recording.
