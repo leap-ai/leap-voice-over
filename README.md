@@ -9,9 +9,9 @@
 
 [Listen to the voices on Leap](https://www.tryleap.ai/recipes/voice-over?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_gallery) or estimate a script locally. Pick a voice, confirm a quote and save the MP3. [TypeScript](#typescript) and [curl](#curl) also show how to check prices without a key.
 
-[Use this template](https://github.com/leap-ai/leap-voice-over/generate) · [Speech guide](https://www.tryleap.ai/docs/examples/speech-and-music?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_docs) · [Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_readme)
+[Use this template](https://github.com/leap-ai/leap-voice-over/generate) · [Voice-over guide](https://www.tryleap.ai/docs/examples/speech-and-music?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_docs) · [Voice-over samples](https://www.tryleap.ai/recipes/voice-over?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_product) · [Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_readme)
 
-**Try Python 3.11 or newer.** No dependencies, account or API key needed.
+**Estimate the cost for free with Python 3.11 or later.** The script reads public prices online. Your text stays on your computer. [Make a recording](#make-a-recording-in-python) with a workspace key. Review the free quote before you spend credit.
 
 ```sh
 git clone https://github.com/leap-ai/leap-voice-over.git
@@ -89,3 +89,5 @@ The tests simulate quotes, a price change, a lost response, polling, saving and 
 The header is a Leap brand illustration. The MIT license applies to the code.
 
 [More Leap examples](https://github.com/leap-ai) · [MIT license](LICENSE)
+
+[AI voice generator](https://www.tryleap.ai/tools/ai-voice-generator) · [All eight GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_examples) · [Leap API and MCP](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=leap-voice-over_developers)
